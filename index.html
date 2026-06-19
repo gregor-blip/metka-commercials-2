@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Na zaslonu — Metka Albreht (koncept)</title>
+<style>
+  :root{ --bone:#faf9f6; --ink:#161616; --muted:#6f6b66; --line:#e4e1da; }
+  *{box-sizing:border-box} html,body{margin:0}
+  body{ background:var(--bone); color:var(--ink);
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased; line-height:1.5; }
+  .wrap{max-width:1080px; margin:0 auto; padding:46px 20px 80px}
+  header{margin-bottom:14px}
+  .kicker{font-size:12px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); margin:0 0 14px}
+  h1{font-size:clamp(30px,6vw,52px); line-height:1.04; letter-spacing:-.02em; font-weight:600; margin:0 0 18px}
+  .lead{font-size:clamp(15px,2.3vw,18px); color:#3a3733; max-width:60ch; margin:0}
+  .note{margin:26px 0 0; font-size:13px; color:var(--muted); border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:12px 0}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:34px 26px; margin-top:40px}
+  .card{margin:0}
+  .thumb{position:relative; aspect-ratio:16/9; background:#1a1a1a; overflow:hidden; cursor:pointer; border:1px solid var(--line)}
+  .thumb img{width:100%; height:100%; object-fit:cover; display:block; filter:grayscale(1) contrast(.96); transition:filter .55s ease}
+  .card:hover .thumb img{filter:grayscale(0) contrast(1)}
+  .play{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none}
+  .play span{width:62px; height:62px; border-radius:50%; background:rgba(250,249,246,.86); display:flex; align-items:center; justify-content:center; transition:transform .3s ease, background .3s ease}
+  .card:hover .play span{transform:scale(1.06); background:rgba(250,249,246,.96)}
+  .play span::after{content:""; margin-left:4px; border-style:solid; border-width:11px 0 11px 18px; border-color:transparent transparent transparent #161616}
+  .thumb.playing img,.thumb.playing .play{display:none}
+  .thumb iframe{width:100%; height:100%; border:0; display:block}
+  .meta{margin-top:14px}
+  .ttl{font-size:15px; font-weight:600; letter-spacing:-.01em; margin:0}
+  .cr{font-size:13px; color:var(--muted); margin:5px 0 0; letter-spacing:.01em}
+  footer{margin-top:64px; padding-top:22px; border-top:1px solid var(--line); font-size:13px; color:var(--muted)}
+  @media (max-width:680px){ .wrap{padding:32px 14px 60px} .grid{grid-template-columns:1fr; gap:30px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker">Metka Albreht — koncept razdelka</p>
+    <h1>Na zaslonu</h1>
+    <p class="lead">Stran je namenoma črno-bela. Tvoje delo je edina barva na njej. Posnetki pri miru mirujejo in so sivi, ko se jih dotakneš, oživijo v polni barvi, ob kliku zaigrajo. Pod vsakim je podpis.</p>
+    <p class="note">Posnetki so zdaj PRAVE reklame Super 16 Production, izbrane naključno samo za prikaz videza. Metka, ti potrdiš, katere si v resnici oblekla ti; podpis "Styling Metka Albreht" je zato zaenkrat le ponazoritev. Naslove in leto dodava, ko izbereš prave.</p>
+  </header>
+
+  <div class="grid" id="grid">
+    <figure class="card">
+      <div class="thumb" data-id="ItepmpT0mAY"><img loading="lazy" src="https://i.ytimg.com/vi/ItepmpT0mAY/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/ItepmpT0mAY/hqdefault.jpg'" alt=""><div class="play"><span></span></div></div>
+      <figcaption class="meta"><p class="ttl">Spar, 25 let</p><p class="cr">Styling Metka Albreht · Produkcija Super 16 Production</p></figcaption>
+    </figure>
+    <figure class="card">
+      <div class="thumb" data-id="W1f34JtiODI"><img loading="lazy" src="https://i.ytimg.com/vi/W1f34JtiODI/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/W1f34JtiODI/hqdefault.jpg'" alt=""><div class="play"><span></span></div></div>
+      <figcaption class="meta"><p class="ttl">Perutnina Ptuj, Natur Premium</p><p class="cr">Styling Metka Albreht · Produkcija Super 16 Production</p></figcaption>
+    </figure>
+    <figure class="card">
+      <div class="thumb" data-id="WD4sC_Q8dpQ"><img loading="lazy" src="https://i.ytimg.com/vi/WD4sC_Q8dpQ/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/WD4sC_Q8dpQ/hqdefault.jpg'" alt=""><div class="play"><span></span></div></div>
+      <figcaption class="meta"><p class="ttl">Telekom Slovenije, OI 2016</p><p class="cr">Styling Metka Albreht · Produkcija Super 16 Production</p></figcaption>
+    </figure>
+    <figure class="card">
+      <div class="thumb" data-id="sYSiQ6dweAw"><img loading="lazy" src="https://i.ytimg.com/vi/sYSiQ6dweAw/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/sYSiQ6dweAw/hqdefault.jpg'" alt=""><div class="play"><span></span></div></div>
+      <figcaption class="meta"><p class="ttl">Sberbank, Ideal kartica</p><p class="cr">Styling Metka Albreht · Produkcija Super 16 Production</p></figcaption>
+    </figure>
+    <figure class="card">
+      <div class="thumb" data-id="Pii9gqo8rI8"><img loading="lazy" src="https://i.ytimg.com/vi/Pii9gqo8rI8/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/Pii9gqo8rI8/hqdefault.jpg'" alt=""><div class="play"><span></span></div></div>
+      <figcaption class="meta"><p class="ttl">Krka, Daleron</p><p class="cr">Styling Metka Albreht · Produkcija Super 16 Production</p></figcaption>
+    </figure>
+    <figure class="card">
+      <div class="thumb" data-id="UodOPt_-Uhs"><img loading="lazy" src="https://i.ytimg.com/vi/UodOPt_-Uhs/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/UodOPt_-Uhs/hqdefault.jpg'" alt=""><div class="play"><span></span></div></div>
+      <figcaption class="meta"><p class="ttl">Lesnina, Spalnica</p><p class="cr">Styling Metka Albreht · Produkcija Super 16 Production</p></figcaption>
+    </figure>
+  </div>
+
+  <footer>Delovni koncept za pogovor. Sivo pri miru, barva ob dotiku, predvajanje ob kliku. Posnetki: javni YouTube Super 16 Production, vgrajeni in podpisani.</footer>
+</div>
+
+<script>
+  document.getElementById('grid').addEventListener('click', function(e){
+    var t = e.target.closest('.thumb');
+    if(!t || t.classList.contains('playing')) return;
+    var id = t.getAttribute('data-id');
+    var f = document.createElement('iframe');
+    f.setAttribute('allow','autoplay; encrypted-media; fullscreen');
+    f.setAttribute('allowfullscreen','');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1';
+    t.classList.add('playing');
+    t.appendChild(f);
+  });
+</script>
+</body>
+</html>
